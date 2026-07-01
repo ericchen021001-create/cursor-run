@@ -206,7 +206,7 @@ def page_market(prs):
 
     # left: TAM column chart
     lw = IN(4.55)
-    T.kicker_band(s, MARGIN, y0, lw, "全球生成式 AI 市场规模（示意）  Global GenAI TAM (illustrative, US$bn)",
+    T.kicker_band(s, MARGIN, y0, lw, "全球生成式 AI 市场规模（示意，US$bn）  GenAI TAM",
                   fill=RED, size=9.5)
     T.column_chart(s, MARGIN, y0 + IN(0.36), lw, IN(2.5),
                    ["2023", "2024", "2025E", "2027E", "2030E"],
